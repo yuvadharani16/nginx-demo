@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>EC2 Deployment</title>
+</head>
+<body style="text-align: center; margin-top: 100px; font-family: Arial, sans-serif;">
+  <h1>Hii Yuvadharani 👋</h1>
+  <h2>Deploying in EC2 🚀</h2>
+  <p>Your website is running successfully on AWS EC2 with Nginx.</p>
+</body>
+</html>
